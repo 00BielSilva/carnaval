@@ -1,0 +1,342 @@
+/* ==========================================================================
+   Agenda de Bloquinhos 2026 - CSS Moderno & Festivo
+   ========================================================================== */
+
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #f5f0ff 0%, #fff0f5 100%);
+    color: #2d1b47;
+    min-height: 100vh;
+    line-height: 1.6;
+  }
+  
+  /* Header com vibe carnaval */
+  header {
+    background: linear-gradient(90deg, #ff006e 0%, #ff5e78 50%, #ff9a8b 100%);
+    color: white;
+    padding: 2.5rem 1rem 2rem;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(255, 0, 110, 0.25);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  header::before {
+    content: "🎭🥁🎉";
+    position: absolute;
+    font-size: 8rem;
+    opacity: 0.08;
+    top: -2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+    user-select: none;
+  }
+  
+  h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    text-shadow: 0 3px 10px rgba(0,0,0,0.25);
+    margin-bottom: 0.8rem;
+  }
+  
+  .filtros {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1.2rem;
+  }
+  
+  select,
+  input[type="text"] {
+    padding: 0.9rem 1.3rem;
+    font-size: 1.05rem;
+    border: none;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.92);
+    color: #2d1b47;
+    min-width: 220px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: all 0.25s ease;
+  }
+  
+  select:focus,
+  input:focus {
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.5), 0 6px 20px rgba(255, 0, 110, 0.3);
+    transform: translateY(-2px);
+  }
+  
+  /* Main content */
+  main {
+    max-width: 1100px;
+    margin: 2.5rem auto;
+    padding: 0 1.2rem;
+  }
+  
+  #eventosContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 1.6rem;
+  }
+  
+  /* Cards bonitões */
+  .evento-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    transition: all 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+    border: 1px solid rgba(255, 105, 180, 0.08);
+    position: relative;
+  }
+  
+  .evento-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(255, 0, 110, 0.22);
+    border-color: #ff4d94;
+  }
+  
+  .evento-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, transparent 0%, rgba(255, 105, 180, 0.06) 100%);
+    opacity: 0;
+    transition: opacity 0.4s;
+    pointer-events: none;
+  }
+  
+  .evento-card:hover::after {
+    opacity: 1;
+  }
+  
+  .evento-card h3 {
+    background: linear-gradient(90deg, #ff006e, #ff4d94);
+    color: white;
+    padding: 1.1rem 1.4rem;
+    margin: 0;
+    font-size: 1.32rem;
+    font-weight: 700;
+  }
+  
+  .meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.1rem;
+    padding: 1rem 1.4rem 0.6rem;
+    font-size: 0.97rem;
+    color: #5a3f7a;
+  }
+  
+  .meta time {
+    font-weight: 600;
+    color: #e91e63;
+  }
+  
+  .local {
+    color: #ff4081;
+    font-weight: 500;
+  }
+  
+  .descricao {
+    padding: 0 1.4rem 1.3rem;
+    color: #444;
+    font-size: 0.98rem;
+    line-height: 1.55;
+  }
+  
+  /* Paginação estilosa */
+  .paginacao {
+    text-align: center;
+    margin: 3rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+  }
+  
+  .paginacao button {
+    padding: 0.8rem 1.8rem;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: white;
+    background: #ff006e;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.25s;
+    box-shadow: 0 4px 14px rgba(255, 0, 110, 0.3);
+  }
+  
+  .paginacao button:hover:not(:disabled) {
+    background: #d6005e;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(214, 0, 94, 0.4);
+  }
+  
+  .paginacao button:disabled {
+    background: #ccc;
+    box-shadow: none;
+    transform: none;
+    cursor: not-allowed;
+  }
+  
+  #pageInfo {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #555;
+    min-width: 140px;
+  }
+  
+  /* Mensagens */
+  .loading,
+  .no-results {
+    text-align: center;
+    padding: 5rem 1rem;
+    font-size: 1.4rem;
+    color: #777;
+    font-weight: 500;
+  }
+  
+  .no-results {
+    color: #e91e63;
+    font-size: 1.5rem;
+  }
+  
+  /* Responsividade */
+  @media (max-width: 600px) {
+    h1 { font-size: 2.2rem; }
+    .filtros { flex-direction: column; align-items: stretch; }
+    select, input { min-width: auto; width: 100%; }
+    #eventosContainer { grid-template-columns: 1fr; }
+  }
+
+  /* Botão Ver no Mapa */
+.btn-mapa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 1rem 1.4rem 1.4rem;
+  padding: 0.8rem 1.4rem;
+  background: linear-gradient(90deg, #00c853, #64dd17);
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(0, 200, 83, 0.3);
+}
+
+.btn-mapa:hover {
+  background: linear-gradient(90deg, #00b140, #39c600);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 200, 83, 0.45);
+}
+
+.btn-mapa:active {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 200, 83, 0.35);
+}
+
+/* Ajuste no card para o botão ficar bem encaixado */
+.evento-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.evento-card .descricao {
+  flex-grow: 1;          /* faz a descrição ocupar o espaço disponível */
+  margin-bottom: 0.5rem;
+}
+/* Tabs */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  flex-wrap: wrap;
+}
+
+.tab-btn {
+  padding: 0.8rem 1.6rem;
+  font-size: 1.05rem;
+  background: #f0f0f5;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.25s;
+  color: #555;
+  font-weight: 600;
+}
+
+.tab-btn.active,
+.tab-btn:hover {
+  background: #ff006e;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(255,0,110,0.3);
+}
+
+.contador {
+  text-align: center;
+  font-size: 1.15rem;
+  color: #e91e63;
+  font-weight: 600;
+  margin: 1rem 0;
+  padding: 0.6rem;
+  background: rgba(233, 30, 99, 0.08);
+  border-radius: 12px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Botão WhatsApp */
+.btn-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.8rem 1.4rem 1.4rem;
+  padding: 0.75rem 1.3rem;
+  background: #25D366;
+  color: white;
+  font-weight: 600;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.25s;
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.3);
+}
+
+.btn-whatsapp:hover {
+  background: #20b858;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.45);
+}
+
+/* Botão favorito */
+.btn-favorito {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  margin-left: 0.6rem;
+  transition: transform 0.2s;
+}
+
+.btn-favorito.active {
+  color: #ffeb3b;
+  transform: scale(1.2);
+}

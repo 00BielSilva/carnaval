@@ -1,0 +1,62 @@
+[
+    {
+      "title": "Amigos da Onça",
+      "date_time": "2026-02-14T07:00",
+      "description": "Estilo cômico e performático com pop, groove, salsa, samba, reggae, funk, maracatu e hits de Lulu Santos, Bob Marley e Anitta.",
+      "complete_address": "Calçadão da Praia do Flamengo, com dispersão na Praia da Glória"
+    },
+    {
+      "title": "Areia",
+      "date_time": "2026-02-15T07:00",
+      "description": "Criado em 2003, o bloco promete animação e diversão com concentração a partir das 07:00 na Orla do Leblon.",
+      "complete_address": "Posto 12, Leblon"
+    },
+    {
+      "title": "Banda de Ipanema",
+      "date_time": "2026-02-14T15:00",
+      "description": "Um dos blocos mais tradicionais, sem carro de som, com percussão e sopros.",
+      "complete_address": "Rua Gomes Carneiro, Ipanema"
+    },
+    {
+      "title": "Banda de Ipanema",
+      "date_time": "2026-02-17T15:00",
+      "description": "Um dos blocos mais tradicionais, sem carro de som, com percussão e sopros.",
+      "complete_address": "Rua Gomes Carneiro, Ipanema"
+    },
+    {
+      "title": "Bangalafumenga",
+      "date_time": "2026-02-15T10:00",
+      "description": "Mistura de funk, samba, MPB, cirandas e composições autorais.",
+      "complete_address": "Monumento aos Pracinhas, Glória"
+    },
+    {
+      "title": "Bagunça Meu Coreto",
+      "date_time": "2026-02-17T09:00",
+      "description": "Marchinhas e sambas de Laranjeiras, inspirado no coreto da Praça São Salvador.",
+      "complete_address": "Rua São Salvador, 56, Flamengo"
+    },
+    {
+      "title": "Bloco da Anitta",
+      "date_time": "2026-02-21T07:00",
+      "description": "Hits de funk, axé e pop com fantasias criativas e cortejo animado.",
+      "complete_address": "Rua Primeiro de Março, Centro"
+    },
+    {
+      "title": "Carmelitas",
+      "date_time": "2026-02-13T08:00",
+      "description": "Marchinhas, samba e ritmos pelas ladeiras de Santa Teresa.",
+      "complete_address": "Largo do Curvelo, Santa Teresa"
+    },
+    {
+      "title": "Carmelitas",
+      "date_time": "2026-02-17T08:00",
+      "description": "Marchinhas, samba e ritmos pelas ladeiras de Santa Teresa.",
+      "complete_address": "Largo do Curvelo, Santa Teresa"
+    },
+    {
+      "title": "Céu na Terra",
+      "date_time": "2026-02-14T07:00",
+      "description": "Orquestra Popular com arranjos de sopros, percussões e vozes.",
+      "complete_address": "Rua Alm. Alexandrino, Santa Teresa"
+    }
+  ]
